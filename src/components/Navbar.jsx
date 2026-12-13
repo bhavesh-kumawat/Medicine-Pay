@@ -35,10 +35,10 @@ export default function Navbar() {
 
             <div className="leading-tight">
               <h1 className="text-sm font-bold text-slate-900 tracking-wide">
-                Q9 MULTY SPECIALITY
+                Medicine Pay
               </h1>
               <p className="text-xs text-blue-600 font-medium">
-                HOSPITAL
+                Site
               </p>
             </div>
 

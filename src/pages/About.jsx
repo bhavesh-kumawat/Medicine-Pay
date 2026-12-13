@@ -31,7 +31,7 @@ export default function About() {
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-8 tracking-tight">Over 25 Years of Medical Excellence</h2>
             <div className="space-y-6 text-slate-600 text-lg leading-relaxed">
               <p>
-                MediCare Plus Hospital started as a small clinic with a big dream: to bring world-class healthcare to everyone. Today, we are a multi-specialty hospital with over 500 beds and 150+ specialists.
+                Medicine Pay Site started as a small clinic with a big dream: to bring world-class healthcare to everyone. Today, we are a multi-specialty hospital with over 500 beds and 150+ specialists.
               </p>
               <p>
                 Our commitment to patient safety and clinical quality has earned us numerous awards and international accreditations. We continuously invest in the latest medical technologies, from robotic surgery to advanced diagnostic imaging.
